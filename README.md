@@ -19,9 +19,9 @@ Xi'an, China
 
 - [课程体系与招生](https://soycodetrail.top/curriculum) — 五阶贯穿式成长路径 · 师生共创实战演示
 - [能力定级测评](https://soycodetrail.top/assessment) — 3 分钟免费测评编程基础与学习起点
-- [开源书籍宝库](https://soycodetrail.top/books) — 精选 333 本 AI / 编程 / 数学 / 通识免费好书
+- [开源书籍宝库](https://soycodetrail.top/books) — 精选 1021 本 AI / 编程 / 数学 / 通识免费好书
 - [Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) — 全球高人气 AI 辅助开发作品精选
-- [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [AI 技能工坊](https://soycodetrail.top/skills) — Agent 插件与精选 Skill 合集
+- [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [AI 技能工坊](https://soycodetrail.top/skills) · [AI 视频工具与 Skill](https://soycodetrail.top/ai-video) — Agent 插件、精选 Skill 与视频工具清单
 - [技术博客](https://soycodetrail.github.io) — Android / Flutter / Vue / AI 实战笔记与学习路线
 
 ### 联系 / 关注我
